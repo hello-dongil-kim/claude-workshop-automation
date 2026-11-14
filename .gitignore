@@ -1,0 +1,16 @@
+# 작업용 문서(로컬 보존, repo 미포함)
+*구현계획*.md
+*세션설계*.md
+
+# 학습자가 만드는 실습 산출물
+/progress.md
+/inbox/
+/drafts/
+/outbox/
+/logs/
+/baseline/
+/weekly-actions.md
+
+# Python
+__pycache__/
+*.pyc
