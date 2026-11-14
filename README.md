@@ -5,7 +5,7 @@
 > **총 소요:** 약 165분 (8블록) + 선택 1블록 15분
 > **핵심 메타포:** 팀에 **야간 근무자**를 한 명 들인다
 
-> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → **Lv.3(업무 자동화)** ← 이 워크샵
+> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → **Lv.3(업무 자동화)** ← 이 워크샵 → Lv.4(팀으로 넘기기) · 전체 지도는 [로드맵](https://github.com/hello-dongil-kim/claude-workshop)
 > 선택 분기: [Obsidian(두 번째 뇌 I)](https://github.com/hello-dongil-kim/claude-workshop-obsidian) · [Knowledge(두 번째 뇌 II)](https://github.com/hello-dongil-kim/claude-workshop-knowledge) — 고른 업무가 쌓인 자료를 읽거나 찾아야 할 때
 
 > **이 세션의 범위:** 제공된 **연습 업무**(회의 메모 → 주간 액션 정리)로 문제 정의부터 예약 실행·운영까지 한 바퀴 돈다. **165분 안에 자기 업무를 자동화하는 것은 목표가 아니다.** 자기 업무 적용은 마지막의 적용 안내가 다루고, 며칠에 걸친다.
