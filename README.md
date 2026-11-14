@@ -70,7 +70,7 @@
 | ---- | -------- |
 | 선행 | Lv.2 이수 (CLAUDE.md, 스킬 경험) |
 | Claude Code | 설치 완료 (데스크톱 앱 / IDE 확장 / CLI 중 하나) |
-| 계정 | Claude 유료 구독 (Pro, Max, Team, Enterprise 중 하나) |
+| 계정 | Claude 유료 구독 (Pro, Max, Ultra, Team, Enterprise 중 하나) |
 | 타이머 | 휴대폰 스톱워치 |
 | (Block 4 기본 경로) | 회사가 허용한 커넥터 1개 — 없으면 폴더 경로로 진행 |
 | (Block 6 기본 경로) | 데스크톱 앱의 예약 작업 — 없으면 수동 실행표로 진행 |
