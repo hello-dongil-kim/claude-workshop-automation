@@ -5,7 +5,7 @@
 > **총 소요:** 약 165분 (8블록) + 선택 1블록 15분
 > **핵심 메타포:** 팀에 **야간 근무자**를 한 명 들인다
 
-> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → **Lv.3(업무 자동화)** ← 이 워크샵 → Lv.4(팀으로 넘기기) · 전체 지도는 [로드맵](https://github.com/hello-dongil-kim/claude-workshop)
+> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → **Lv.3(업무 자동화)** ← 이 워크샵 → [Lv.4(팀으로 넘기기)](https://github.com/hello-dongil-kim/claude-workshop-team) · 전체 지도는 [로드맵](https://github.com/hello-dongil-kim/claude-workshop)
 > 선택 분기: [Obsidian(두 번째 뇌 I)](https://github.com/hello-dongil-kim/claude-workshop-obsidian) · [Knowledge(두 번째 뇌 II)](https://github.com/hello-dongil-kim/claude-workshop-knowledge) — 고른 업무가 쌓인 자료를 읽거나 찾아야 할 때
 
 > **이 세션의 범위:** 제공된 **연습 업무**(회의 메모 → 주간 액션 정리)로 문제 정의부터 예약 실행·운영까지 한 바퀴 돈다. **165분 안에 자기 업무를 자동화하는 것은 목표가 아니다.** 자기 업무 적용은 마지막의 적용 안내가 다루고, 며칠에 걸친다.
@@ -76,9 +76,9 @@
 | (Block 6 기본 경로) | 데스크톱 앱의 예약 작업 — 없으면 수동 실행표로 진행 |
 | (Block 8, 선택) | 다른 회사의 AI 채팅 앱 |
 
-> **외부 연결·예약을 쓸 수 없는 환경이어도 완주할 수 있다.** Block 4는 폴더 입출력, Block 6은 수동 실행표로 진행한다(수동 실행형). 시작할 때 튜터가 한 번 묻는다.
+> **외부 연결·예약을 쓸 수 없는 환경이어도 완주할 수 있다.** Block 4는 폴더 입출력, Block 6은 수동 실행표로 진행한다(수동 실행형). 시작할 때 튜터가 연결과 예약을 따로 묻는다. 한쪽만 바꿔도 된다.
 
-> **변동 정보:** 커넥터와 예약 기능의 이름·위치·필요한 플랜은 버전과 회사 설정에 따라 다르다. 이 자료는 2026-11 공식 문서 기준이다. 화면이 다르면 [공식 문서](https://code.claude.com/docs)에서 현재 이름을 확인한다.
+> **변동 정보:** 커넥터와 예약 기능의 이름·위치·필요한 플랜은 버전과 회사 설정에 따라 다르다. 이 자료는 2026-12 공식 문서 기준이다. 화면이 다르면 [공식 문서](https://code.claude.com/docs)에서 현재 이름을 확인한다.
 
 ---
 
@@ -175,7 +175,7 @@ claude-workshop-automation/
 | `/weekly-actions`가 안 보임 | `.claude/skills/weekly-actions/SKILL.md` 위치와 맨 위 `name:` 확인. 안 되면 "그 파일을 읽고 그대로 실행해줘" |
 | 결과가 `outbox/`에 생김 | 스킬의 "출력" 절에 `drafts/`까지만 쓴다는 문장이 있는지 확인 |
 | 빈 입력인데 "완료, 0건" | 스킬의 "입력" 절에 빈 파일 규칙이 없다. `check-criteria.md`에서 옮긴다 (B5) |
-| 예약 시각이 지났는데 기록 없음 | 앱이 켜져 있었는지, 컴퓨터가 잠들지 않았는지, 작업 폴더가 맞는지, 폴더가 동기화 폴더 안에 있지 않은지 (B6) |
+| 예약 시각이 지났는데 기록 없음 | 앱이 켜져 있었는지, 컴퓨터가 잠들지 않았는지, 로컬 작업(Only on this computer)이고 작업 폴더가 맞는지, 폴더가 동기화 폴더 안에 있지 않은지 (B6) |
 | 커넥터·예약 화면이 없음 | 수동 실행형으로 진행 — B4 (나), B6 (나) |
 
 ---

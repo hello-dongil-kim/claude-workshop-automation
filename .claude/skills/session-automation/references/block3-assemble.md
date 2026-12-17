@@ -101,10 +101,10 @@ baseline/step-table.md 와 check-criteria.md 를 읽고,
 
 모두 끝나면 **이 대화에서** "완료"라고 입력한다.
 
-> ✅ **이렇게 되면 성공:** `/weekly-actions` 실행으로 `drafts/weekly-actions.md`가 생기고 표 아래에 검사별 예/아니오가 적혀 있다. `before-after.md`에 대조 기록이 1건 이상("차이 없음" 포함) 있고 실행·검토·수정 시간이 따로 적혀 있다. `baseline/skill-run1.md`(측정한 실행의 초안 사본)가 있다. `outbox/`는 아직 비어 있다.
+> ✅ **이렇게 되면 성공:** `/weekly-actions` 실행으로 `drafts/weekly-actions.md`가 생기고 맨 위에 실행 시각과 입력 파일, 표 아래에 검사별 예/아니오가 적혀 있고 모두 '예'다 ('아니오'가 있으면 Step 5로 간다). `before-after.md`에 대조 기록이 1건 이상("차이 없음" 포함) 있고 실행·검토·수정 시간이 따로 적혀 있다. `baseline/skill-run1.md`(측정한 실행의 초안 사본)가 있다. `outbox/`는 아직 비어 있다.
 
 **막힐 때:**
-- Claude가 `.claude/skills/` 안의 파일을 고칠 때 승인을 묻는다. 내용을 보고 허용한다. "고쳤다"고 하는데 파일이 그대로면 승인이 거부된 것이다 — 파일을 직접 열어 확인한다.
+- Claude가 `.claude/skills/` 안의 파일을 고칠 때 승인을 묻는다. 내용을 보고 허용한다. "고쳤다"는 말 대신 파일을 직접 열어 확인한다. 그대로면 승인이 거부됐을 수 있다. 다시 요청한다.
 - `/weekly-actions`가 안 보이면: 폴더가 `.claude/skills/weekly-actions/SKILL.md` 위치인지, 맨 위 `name:`이 `weekly-actions`인지 본다. 그래도 안 되면 "`.claude/skills/weekly-actions/SKILL.md`를 읽고 그대로 실행해줘"라고 입력한다. Claude Code를 다시 열어야 했다면 `/session-automation`을 다시 실행한다 — `progress.md`를 읽고 이어간다.
 - 결과가 `outbox/`나 다른 곳에 생겼으면 스킬의 "출력" 절에 `drafts/`까지만 쓴다는 문장이 있는지 본다.
 - 함정 4개를 전부 놓쳤다면 스킬의 "단계"에 ★ 규칙이 빠진 것이다. Step 2로 돌아간다.
