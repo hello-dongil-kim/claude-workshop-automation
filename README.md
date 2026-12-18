@@ -8,7 +8,7 @@
 > **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → **Lv.3(업무 자동화)** ← 이 워크샵 → [Lv.4(팀으로 넘기기)](https://github.com/hello-dongil-kim/claude-workshop-team) · 전체 지도는 [로드맵](https://github.com/hello-dongil-kim/claude-workshop)
 > 선택 분기: [Obsidian(두 번째 뇌 I)](https://github.com/hello-dongil-kim/claude-workshop-obsidian) · [Knowledge(두 번째 뇌 II)](https://github.com/hello-dongil-kim/claude-workshop-knowledge) — 고른 업무가 쌓인 자료를 읽거나 찾아야 할 때
 
-> **이 세션의 범위:** 제공된 **연습 업무**(회의 메모 → 주간 액션 정리)로 문제 정의부터 예약 실행·운영까지 한 바퀴 돈다. **165분 안에 자기 업무를 자동화하는 것은 목표가 아니다.** 자기 업무 적용은 마지막의 적용 안내가 다루고, 며칠에 걸친다.
+> **이 세션의 범위:** 제공된 **연습 업무**(회의 메모 → 주간 액션 정리)로 문제 정의부터 예약 실행·운영까지 한 바퀴 돈다. **165분 안에 자기 업무를 자동화하는 것은 목표가 아니다.** 자기 업무 적용은 블록이 끝난 뒤 혼자 하는 **마무리 과제**이고, 며칠에 걸친다.
 
 ---
 
@@ -61,6 +61,20 @@
 6. **결정 로그와 전후 비교표**
 
 이 여섯 가지 양식은 자기 업무에 그대로 다시 쓴다.
+
+### 마무리 과제 — 내 업무로 한 바퀴
+
+연습을 마친 것과 내 업무에 옮길 수 있는 것은 다르다. Block 0~7을 마치면 과제를 할 수 있다. 선택인 Block 8을 하기로 했다면 그 뒤에 튜터가 과제를 안내한다.
+
+| 항목 | 내용 |
+| ---- | ---- |
+| 무엇을 | 내 반복 업무 하나를 사다리부터 판정까지 혼자 해 본다. 만들지 않기로 하거나 해 보고 접는 것도 결과다 |
+| 어디서 | 이 워크샵 폴더 **밖**의 새 폴더. 회사가 허용한 자료만 쓴다 |
+| 얼마나 | 165분 밖. 며칠에 걸친다 |
+| 튜터는 | 단계를 안내하지 않고, 내 업무의 검사나 판정을 대신 써 주지 않는다. 막히면 다시 볼 블록만 알려 준다 |
+| 끝나면 | 숫자와 예/아니오만 적은 완료 기록을 이 폴더에 두고 `/session-automation`을 다시 실행한다 |
+
+과제 문서는 `.claude/skills/session-automation/references/apply-guide.md`다. 점수도 수료 기준도 없다. Lv.4는 연습 자동화로 진행하므로 과제를 마치지 않아도 시작할 수 있다.
 
 ---
 
@@ -132,7 +146,7 @@ B0  →  B1  →  B2   →   B3  →  B4  →  B5    →    B6  →  B7        +
 
 ## 진행 방법
 
-각 블록은 **2턴**이다. Phase A(설명 + 직접 실행) → "완료" 입력 → Phase B(퀴즈). 퀴즈가 끝나면 다음 블록으로 자동으로 넘어간다. 진도는 `progress.md`에 저장되어, 다음에 `/session-automation`을 실행하면 이어서 진행한다.
+각 블록은 **2턴**이다. Phase A(설명 + 직접 실행) → "완료" 입력 → Phase B(퀴즈). 퀴즈가 끝나면 다음 블록으로 자동으로 넘어간다. 진도는 `progress.md`에 저장되어, 다음에 `/session-automation`을 실행하면 이어서 진행한다. Block 0~7을 마친 뒤 다시 실행하면 마무리 과제의 완료 기록을 확인한다.
 
 Block 1과 Block 2의 산출물은 **직접 쓴다.** 튜터에게 대신 만들어 달라고 하지 않는다. 그 결과가 뒤 블록의 기준이 된다.
 
@@ -150,7 +164,7 @@ claude-workshop-automation/
 ├── scripts/check_blocks.py          블록 파일 형식 검사 (만드는 사람용)
 └── .claude/skills/session-automation/
     ├── SKILL.md                     튜터 라우터
-    ├── references/ (10)             block0~8 + apply-guide (한 바퀴 뒤 적용 안내)
+    ├── references/ (10)             block0~8 + apply-guide (마무리 과제)
     └── templates/
         ├── problem-statement.md     B0
         ├── step-table.md            B1
@@ -158,6 +172,7 @@ claude-workshop-automation/
         ├── weekly-actions-skill/    B3 — 스킬 뼈대
         ├── before-after.md          B3·B7
         ├── run-log.md               B5
+        ├── capstone-record.md       마무리 과제 완료 기록
         ├── manual-run-sheet.md      B6 (수동 실행형)
         ├── decision-log.md          B7
         └── progress-template.md

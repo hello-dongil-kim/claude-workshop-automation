@@ -16,7 +16,8 @@ STOP_LINE = '실행이 끝나면 "완료" 또는 "다음"이라고 입력해주�
 FILES = ["samples/meeting-notes/01-product-sync.md", "samples/meeting-notes/02-marketing-weekly.md",
          "samples/meeting-notes/03-ops-review.md", "samples/expected/weekly-actions.md",
          "samples/broken/05-no-actions.md", "README.md",
-         ".claude/skills/session-automation/references/apply-guide.md"]
+         ".claude/skills/session-automation/references/apply-guide.md",
+         ".claude/skills/session-automation/templates/capstone-record.md"]
 EMPTY = "samples/broken/04-empty.md"   # 고장 실습용. 비어 있어야 한다
 REQUIRED = {"EXPLAIN": ["🎙️"],
             "EXECUTE": ["✅ **이렇게 되면 성공:**", "**막힐 때:**", STOP_LINE],
@@ -85,6 +86,10 @@ def main() -> int:
                 p.read_text(encoding="utf-8") for p in SKILL.rglob("*.md")))):
             if not (SKILL / "templates" / ref).exists():
                 errors.append(f"templates/{ref}: 참조되지만 없음")
+        prog = SKILL / "templates/progress-template.md"
+        if not prog.is_file() or not re.search(r"^- \[ \] 마무리 과제", prog.read_text(encoding="utf-8"), re.M) \
+                or "capstone-record.md" not in rt:
+            errors.append("마무리 과제: 진도 양식의 과제 줄 또는 SKILL.md의 완료 기록 안내가 없음")
         if "STOP PROTOCOL" not in rt:
             errors.append("SKILL.md: STOP PROTOCOL 없음")
     else:
